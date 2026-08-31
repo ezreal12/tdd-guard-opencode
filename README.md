@@ -12,7 +12,7 @@
 > more reliable validation and no test reporters to set up. New projects should
 > start there. TDD Guard remains maintained for the projects that rely on it.
 
-Automated Test-Driven Development enforcement for Claude Code.
+Automated Test-Driven Development enforcement for Claude Code and OpenCode.
 
 <p align="center">
   <img src="docs/assets/tdd-guard-demo.gif" alt="TDD Guard blocking TDD violations" width="1200">
@@ -27,6 +27,7 @@ TDD Guard ensures Claude Code follows Test-Driven Development principles. When y
 - **Lint Integration** - Enforces refactoring using your linting rules
 - **Customizable Rules** - Adjust validation rules to match your TDD style
 - **Flexible Validation** - Choose faster or more capable models for your needs
+- **Multi-tool Support** - Works with Claude Code and OpenCode
 - **Session Control** - Toggle on and off mid-session
 
 ## Getting Started
@@ -38,6 +39,8 @@ TDD Guard ensures Claude Code follows Test-Driven Development principles. When y
 
 ### Installation
 
+#### Claude Code
+
 Open Claude Code in your project and run:
 
 1. `/plugin marketplace add nizos/tdd-guard`
@@ -45,6 +48,22 @@ Open Claude Code in your project and run:
 3. `/tdd-guard:setup`
 
 This adds the marketplace, installs the plugin, and configures the test reporter for your project. You may need to restart your terminal session or IDE extension for the setup skill to appear. For manual installation and configuration, see the [installation guide](docs/installation.md).
+
+#### OpenCode
+
+Copy the OpenCode plugin from this repository to your project:
+
+```bash
+cp -r plugin-opencode/.opencode ./
+```
+
+Then run the setup command in OpenCode:
+
+```
+/tdd-guard-setup
+```
+
+For detailed setup instructions, see the [OpenCode installation guide](docs/opencode.md).
 
 ## Configuration
 

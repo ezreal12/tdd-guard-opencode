@@ -1,0 +1,18 @@
+{
+  "name": "tdd-guard-opencode",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OpenCode plugin wrapping the tdd-guard CLI to enforce TDD during file modifications.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@opencode-ai/plugin": "^1.18.25"
+  }
+}

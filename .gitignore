@@ -43,6 +43,10 @@ TODO.md
 # TDD Guard data directory
 .claude/tdd-guard/
 
+# Local opencode config (tdd-guard plugin source is in plugin-opencode/)
+**/.opencode/
+!plugin-opencode/.opencode/
+
 # Ignore .claude directories in subdirectories (not at project root)
 **/.claude/
 

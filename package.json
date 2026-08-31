@@ -1,7 +1,7 @@
 {
   "name": "tdd-guard",
   "version": "1.7.0",
-  "description": "Automated Test-Driven Development enforcement for Claude Code",
+  "description": "Automated Test-Driven Development enforcement for Claude Code and OpenCode",
   "author": "Nizar Selander",
   "license": "MIT",
   "repository": {
@@ -11,10 +11,12 @@
   "keywords": [
     "tdd",
     "test-driven-development",
+    "testing",
     "claude",
     "claude-code",
+    "opencode",
     "hooks",
-    "testing",
+    "plugins",
     "ai-tools",
     "code-quality",
     "linting"
@@ -36,7 +38,9 @@
     "dist",
     "!dist/*.tsbuildinfo",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "plugin",
+    "plugin-opencode"
   ],
   "scripts": {
     "build:workspaces": "npm run build --workspaces --if-present",

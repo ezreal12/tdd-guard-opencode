@@ -63,6 +63,15 @@ You can also configure hooks interactively by typing `/hooks` in Claude Code.
 }
 ```
 
+## OpenCode Installation
+
+OpenCode uses a different plugin system, so it requires a separate installation path:
+
+1. Copy the `plugin-opencode/.opencode` folder into your project root
+2. Restart OpenCode
+
+For detailed instructions, see the [OpenCode installation guide](opencode.md).
+
 ## 3. Add Test Reporter
 
 TDD Guard needs to capture test results from your test runner. Choose your language below:
